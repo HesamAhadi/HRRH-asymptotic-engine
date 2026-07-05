@@ -9,6 +9,8 @@ than SymPy’s Gruntz algorithm.
 
 ## Reference
 
+https://osf.io/2wtz9
+
 This implementation accompanies the following papers:
 
 - **CRSG** : *A Convergent String Rewriting System for Asymptotic Growth Classes* (the original framework, first code base).  
